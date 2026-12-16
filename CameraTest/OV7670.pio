@@ -1,0 +1,38 @@
+.program ov7670
+
+    WAIT 1 PIN 6       ; WAIT FOR VSYNC HIGH
+
+.wrap_target
+LOOP_START:
+    WAIT 1 PIN 5        ; WAIT FOR HREF HIGH
+
+MAINLOOP:
+                        ; DATA NOW GETS PUSHED AUTOMATICALLY AFTER 32BITS
+    WAIT 1 PIN 4        ; WAIT FOR PCLK HIGH
+    IN PINS 4           ; STORE 4 BITS IN ISR (ONLY R DATA FROM RG)
+    WAIT 0 PIN 4        ; WAIT PCLK LOW
+
+    WAIT 1 PIN 4        ; WAIT FOR PCLK HIGH
+                        ; DONT STORE 8 BITS IN ISR (Bx DATA)
+    WAIT 0 PIN 4        ; WAIT PCLK LOW
+
+
+    JMP PIN MAINLOOP    ; CONTINUE IF HREF HIGH, HAVE TO SET PIN IN C CODE
+
+.wrap
+
+%c-sdk {
+
+static inline void ov7670_program_init (PIO pio, uint sm, uint offset, uint inPin, uint hrefPin) {
+    pio_sm_config c = ov7670_program_get_default_config(offset);
+
+    sm_config_set_in_pins(&c, inPin);
+    sm_config_set_in_shift(&c, false, true, 32);
+    sm_config_set_jmp_pin(&c, hrefPin);
+
+    pio_sm_set_consecutive_pindirs(pio, sm, inPin, 11,  false);
+
+    pio_sm_init(pio, sm, offset, &c);
+}
+
+%}

@@ -1,0 +1,7 @@
+/home/antonio/Documents/Programming/Printer/MetalPrinterV2/Nozzle/HeighSensor/V1/Testing/CameraTest/build/pioasm/CMakeFiles/pioasm.dir
+/home/antonio/Documents/Programming/Printer/MetalPrinterV2/Nozzle/HeighSensor/V1/Testing/CameraTest/build/pioasm/CMakeFiles/edit_cache.dir
+/home/antonio/Documents/Programming/Printer/MetalPrinterV2/Nozzle/HeighSensor/V1/Testing/CameraTest/build/pioasm/CMakeFiles/rebuild_cache.dir
+/home/antonio/Documents/Programming/Printer/MetalPrinterV2/Nozzle/HeighSensor/V1/Testing/CameraTest/build/pioasm/CMakeFiles/list_install_components.dir
+/home/antonio/Documents/Programming/Printer/MetalPrinterV2/Nozzle/HeighSensor/V1/Testing/CameraTest/build/pioasm/CMakeFiles/install.dir
+/home/antonio/Documents/Programming/Printer/MetalPrinterV2/Nozzle/HeighSensor/V1/Testing/CameraTest/build/pioasm/CMakeFiles/install/local.dir
+/home/antonio/Documents/Programming/Printer/MetalPrinterV2/Nozzle/HeighSensor/V1/Testing/CameraTest/build/pioasm/CMakeFiles/install/strip.dir

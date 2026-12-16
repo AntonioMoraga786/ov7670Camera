@@ -1,0 +1,5 @@
+/home/antonio/Documents/Programming/Printer/MetalPrinterV2/Nozzle/HeighSensor/V1/Testing/CameraTest/build/pioasm-install/pioasm/pioasm
+/home/antonio/Documents/Programming/Printer/MetalPrinterV2/Nozzle/HeighSensor/V1/Testing/CameraTest/build/pioasm-install/pioasm/pioasmTargets.cmake
+/home/antonio/Documents/Programming/Printer/MetalPrinterV2/Nozzle/HeighSensor/V1/Testing/CameraTest/build/pioasm-install/pioasm/pioasmTargets-release.cmake
+/home/antonio/Documents/Programming/Printer/MetalPrinterV2/Nozzle/HeighSensor/V1/Testing/CameraTest/build/pioasm-install/pioasm/pioasmConfig.cmake
+/home/antonio/Documents/Programming/Printer/MetalPrinterV2/Nozzle/HeighSensor/V1/Testing/CameraTest/build/pioasm-install/pioasm/pioasmConfigVersion.cmake
